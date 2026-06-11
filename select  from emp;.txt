@@ -1,0 +1,41 @@
+ select * from emp;
++-----+----------+-----+--------+--------------+
+| id  | name     | age | salary | department   |
++-----+----------+-----+--------+--------------+
+| 100 | laxmi    |  18 |  87619 | python       |
+| 110 | chinnu   |  25 |  76620 | c            |
+| 120 | prasanna |  51 |  76522 | sql          |
+| 130 | rajitha  |  54 |  31000 | c++          |
+| 140 | sai      |  43 |  48567 | java         |
+| 150 | srinu    |  29 |  57937 | data entry   |
+| 160 | nandhu   |  46 |  87618 | excel        |
+| 170 | saru     |  34 |  53006 | powerpoint   |
+| 180 | srav     |  40 |  46000 | data analyst |
+| 210 | jyothi   |  35 | 200029 | sequel       |
++-----+----------+-----+--------+--------------+
+
+
+select * from emp where salary>50000;
++-----+----------+-----+--------+------------+
+| id  | name     | age | salary | department |
++-----+----------+-----+--------+------------+
+| 100 | laxmi    |  18 |  87619 | python     |
+| 110 | chinnu   |  25 |  76620 | c          |
+| 120 | prasanna |  51 |  76522 | sql        |
+| 150 | srinu    |  29 |  57937 | data entry |
+| 160 | nandhu   |  46 |  87618 | excel      |
+| 170 | saru     |  34 |  53006 | powerpoint |
+| 210 | jyothi   |  35 | 200029 | sequel     |
++-----+----------+-----+--------+------------+
+
+
+select * from emp where age>=25 and age<=40;
++-----+--------+-----+--------+--------------+
+| id  | name   | age | salary | department   |
++-----+--------+-----+--------+--------------+
+| 110 | chinnu |  25 |  76620 | c            |
+| 150 | srinu  |  29 |  57937 | data entry   |
+| 170 | saru   |  34 |  53006 | powerpoint   |
+| 180 | srav   |  40 |  46000 | data analyst |
+| 210 | jyothi |  35 | 200029 | sequel       |
++-----+--------+-----+--------+--------------+
